@@ -1,20 +1,19 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  title: "Casebang — AI 工具集",
+  description: "Casebang 内部 AI 工具门户，聚合 TK 素材分析等模块。",
+  themeColor: "#ebebeb",
+  openGraph: {
+    title: "Casebang — AI 工具集",
+    description: "Casebang 内部 AI 工具门户，聚合 TK 素材分析等模块。",
+    url: "https://casebang.tech",
+    images: ["/huyml/Images/image-sharing.jpg"],
+  },
+  icons: {
+    icon: "/huyml/Images/Favicon.png",
+  },
 };
 
 export default function RootLayout({
@@ -23,11 +22,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="zh-CN" className="h-full">
+      <body className="min-h-full">{children}</body>
     </html>
   );
 }

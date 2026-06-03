@@ -47,3 +47,6 @@ next-env.d.ts
 
 # Local temp files
 temp/
+
+# Reverse-engineering scratch (not needed for deploy)
+docs/research/huyml.co/
